@@ -1,0 +1,10 @@
+project: savantenvs/monolith
+target: mq_query
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mq_query/testsuite
+cmds:
+  - cmd: /mayhem/mq_query
+    timeout: 5
+    libfuzzer: true
+    sanitizer: true
